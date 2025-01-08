@@ -63,10 +63,19 @@ p {
 }
 .donate-btn {
   background-color: var(--orange-dark);
-  color: white;
-  padding: 5px 8px;
+  color: var(--white);
+  padding: 10px 15px;
   border: none;
   border-radius: 3px;
+  transition: all 0.3s ease;
+}
+.donate-btn:hover {
+  background-color: var(--white);
+  color: var(--orange-dark);
+  transform: scale(1.1);
+  border: none;
+  border-radius: 3px;
+  border: 1px solid var(--orange-dark);
 }
 
 /* Navigation */
@@ -86,6 +95,10 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+}
+.navigation__link:hover {
+  color: var(--orange-dark);
+  text-decoration: underline;
 }
 
 /* Text styles */
@@ -132,7 +145,7 @@ p {
   background-image: url("/images/header-bike.jpg");
   background-color: var(--grey-light);
   padding: 40px;
-  height: 240px;
+  height: 238px;
   text-align: left;
 }
 
@@ -140,6 +153,7 @@ p {
   margin-bottom: 1rem;
   font-size: 2.5rem;
   color: white;
+  margin-top: 2rem;
 }
 
 .hero p {
@@ -150,18 +164,37 @@ p {
 
 .hero-btn2 {
   background-color: white;
-  padding: 5px;
+  padding: 10px 15px;
   color: var(--orange-dark);
   border: none;
   border-radius: 5px;
+  transition: all 0.3s ease;
+}
+.hero-btn2:hover {
+  background-color: var(--orange-dark);
+  transform: scale(1.1);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-left: 5px;
 }
 
 .hero-btn1 {
   background-color: var(--orange-dark);
   color: white;
-  padding: 5px;
+  padding: 10px 15px;
   border: none;
   border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.hero-btn1:hover {
+  background-color: white;
+  color: var(--orange-dark);
+  transform: scale(1.1);
+  border: none;
+  border-radius: 5px;
+  margin-right: 5px;
 }
 
 /* Headings */
@@ -193,7 +226,7 @@ p {
 .article {
   margin-bottom: 1rem;
   border: 2px solid var(--grey-light);
-  padding: 8px;
+  padding: 10px 15px;
   display: flex;
   flex-direction: row;
   gap: 20px;
@@ -264,7 +297,7 @@ p {
   display: flex;
   flex-direction: column;
   min-width: 350px;
-  margin-top: -45px;
+  margin-top: -42px;
 }
 
 /* Footer */
