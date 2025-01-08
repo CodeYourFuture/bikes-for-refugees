@@ -5,26 +5,30 @@
  * 
  */
 
- :root {
-   --grey-dark: #292b2c;
-   --grey-light: #e4e4e4;
-   --orange-dark: #c05326;
-   --orange-light: #f7eae4;
-   --white: #fff;
- }
+:root {
+  --grey-dark: #292b2c;
+  --grey-light: #e4e4e4;
+  --orange-dark: #c05326;
+  --orange-light: #f7eae4;
+  --white: #fff;
+}
 
 body {
   margin: 0;
 }
 
-body,
-button {
+body {
   font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
   color: var(--grey-dark);
   font-size: 1rem;
 }
 
-h1,h2,h3,h4,h5,h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   margin-top: 0;
   margin-bottom: 0;
 }
@@ -57,12 +61,20 @@ p {
   max-height: 90px;
   width: auto;
 }
+.donate-btn {
+  background-color: var(--orange-dark);
+  color: white;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 3px;
+}
 
 /* Navigation */
 
 .navigation__list {
   display: flex;
   list-style: none;
+  gap: 35px;
 }
 
 .navigation__item {
@@ -75,7 +87,6 @@ p {
   text-transform: uppercase;
   text-decoration: none;
 }
-
 
 /* Text styles */
 
@@ -92,11 +103,9 @@ p {
   border-left-color: var(--orange-dark);
 }
 
-
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
-
+/* INSERT BUTTON STYLES HERE */
 
 /* Content */
 
@@ -120,20 +129,40 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url("/images/header-bike.jpg");
   background-color: var(--grey-light);
+  padding: 40px;
+  height: 240px;
+  text-align: left;
 }
 
 .hero h1 {
   margin-bottom: 1rem;
   font-size: 2.5rem;
+  color: white;
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+  color: white;
 }
 
+.hero-btn2 {
+  background-color: white;
+  padding: 5px;
+  color: var(--orange-dark);
+  border: none;
+  border-radius: 5px;
+}
+
+.hero-btn1 {
+  background-color: var(--orange-dark);
+  color: white;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+}
 
 /* Headings */
 
@@ -145,6 +174,7 @@ p {
   font-size: 1rem;
   font-weight: 600;
   text-transform: uppercase;
+  padding-top: 40px;
 }
 
 .heading-underline:before {
@@ -158,11 +188,27 @@ p {
   background: var(--orange-dark);
 }
 
-
 /* Article */
 
 .article {
   margin-bottom: 1rem;
+  border: 2px solid var(--grey-light);
+  padding: 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.bottom-articles {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+.article-btm {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--grey-light);
+  padding: 8px;
+  width: 400px;
 }
 
 .article__title {
@@ -209,6 +255,7 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: end;
 }
 
 /* Sidebar */
@@ -217,12 +264,14 @@ p {
   display: flex;
   flex-direction: column;
   min-width: 350px;
+  margin-top: -45px;
 }
 
 /* Footer */
 
-.footer {
+footer {
   margin-top: 2rem;
+  text-align: center;
 }
 
 .footer__content {
@@ -233,7 +282,7 @@ p {
 
 .footer p {
   padding-bottom: 1rem;
-  text-align: center;
+
   font-size: 0.85rem;
 }
 
