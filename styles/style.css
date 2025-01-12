@@ -63,6 +63,7 @@ p {
 .navigation__list {
   display: flex;
   list-style: none;
+  gap: 20px;
 }
 
 .navigation__item {
@@ -75,7 +76,26 @@ p {
   text-transform: uppercase;
   text-decoration: none;
 }
+.navigation__link:hover{
+  color: #c05326;
+}
+.donate-btn{
+  background-color: #c05326;;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
 
+.donate-btn:hover{
+  background-color: #f7eae4;
+  color: #292b2c;
+}
 
 /* Text styles */
 
@@ -120,24 +140,41 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url("..//images/header-bike.jpg");
   background-color: var(--grey-light);
+  height: 362px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20px;
 }
 
 .hero h1 {
   margin-bottom: 1rem;
   font-size: 2.5rem;
+  color: white;
+  padding-top: 15%;
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+  color: white;
+}
+.donate2{
+  border: none;
+  padding: 10px 22px;
 }
 
+.btn-volunteer{
+  color: #c05326;
+  background-color: #f7eae4;
+}
 
 /* Headings */
 
 .heading-underline {
+  margin-top: 30px;
   position: relative;
   margin-bottom: 2rem;
   padding-bottom: 0.5rem;
@@ -158,11 +195,29 @@ p {
   background: var(--orange-dark);
 }
 
+.bottom{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.bottom-articles{
+  gap: 10px;
+  flex-grow: 1;
+  display: flex;
+  justify-content: space-evenly;
+}
 
 /* Article */
 
 .article {
   margin-bottom: 1rem;
+  border: 1px bisque solid;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+  text-align: center;
+  padding: 10px;
 }
 
 .article__title {
@@ -182,8 +237,11 @@ p {
 }
 
 .article__thumbnail {
-  object-fit: contain;
+  display: inline;
+  visibility: visible;
+  height: 5rem;
   width: 5rem;
+
 }
 
 .article__read-more {
@@ -203,11 +261,14 @@ p {
 }
 
 .fa {
+  margin-top: 2.5px;
   margin-right: 0.5rem;
   color: var(--orange-dark);
 }
 
 .facebook-link {
+  display: flex;
+  justify-content: flex-end;
   color: var(--orange-dark);
 }
 
