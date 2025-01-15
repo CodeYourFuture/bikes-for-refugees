@@ -66,7 +66,7 @@ p {
 }
 
 .navigation__item {
-  padding: 0.5rem 0;
+  padding: 0.5rem 15px;
 }
 
 .navigation__link {
@@ -74,8 +74,11 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+  transition: all 1s ease-in-out;
 }
-
+.navigation__link:hover{
+  color: var(--orange-dark);
+}
 
 /* Text styles */
 
@@ -95,7 +98,31 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+  .mainButton{
+    background-color: var(--orange-dark);
+    color: var(--orange-light);
+    border:none;
+    border-radius: 5px;
+    padding: 10px 5px;
+    margin: 20px;
+    transition: all 1s ease-in-out;
+  }
+  .mainButton:hover{
+    background-color: var(--orange-light);
+    color: var(--orange-dark);
+  }
+  .subButton{
+    background-color: var(--white);
+    color: var(--orange-dark);
+    border:none;
+    border-radius: 5px;
+    padding: 10px 5px;
+    transition: all 1s ease-in-out;
+  }
+  .subButton:hover{
+    background-color: var(--orange-dark);
+    color: var(--orange-light);
+  }
 
 
 /* Content */
@@ -120,18 +147,26 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url('../images/header-bike.jpg');
   background-color: var(--grey-light);
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  margin-bottom: 25px;
+  color: #e4e4e4;
 }
 
 .hero h1 {
   margin-bottom: 1rem;
   font-size: 2.5rem;
+  padding:15px;
+
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+  padding: 15px;
 }
 
 
@@ -163,8 +198,15 @@ p {
 
 .article {
   margin-bottom: 1rem;
+  border:2px solid var(--orange-light);
+  border-radius: 5px;
+  padding:10px;
 }
-
+.article-container{
+  display: flex;
+  gap: 5px;
+  justify-content: space-around;
+}
 .article__title {
   margin-bottom: 0.5rem;
   font-size: 1rem;
@@ -209,6 +251,7 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: right;
 }
 
 /* Sidebar */
