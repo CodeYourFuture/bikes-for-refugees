@@ -63,6 +63,7 @@ p {
 .navigation__list {
   display: flex;
   list-style: none;
+  padding:8px;
 }
 
 .navigation__item {
@@ -74,6 +75,7 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+  padding:8px;
 }
 
 
@@ -135,6 +137,9 @@ button{
 .hero {
   background-image: url("../images/header-bike.jpg");
   background-color: var(--grey-light);
+  margin-bottom: 3rem;
+  color: white;
+  padding: 5rem;
 }
 
 .hero h1 {
