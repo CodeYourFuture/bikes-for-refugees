@@ -105,6 +105,13 @@ button{
   border-radius: 3px;
   padding: 5px;
 }
+button:hover{
+  color: white;
+  background-color:#c05326 ;
+  border: none;
+  border-radius: 3px;
+  padding: 5px;
+}
 
   /* INSERT BUTTON STYLES HERE */
 .btn{
@@ -114,7 +121,13 @@ button{
   border-radius: 3px;
   padding: 5px;
 }
-
+.btn:hover{
+  color: #c05326;
+  background-color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 5px;
+}
 /* Content */
 
 .content {
