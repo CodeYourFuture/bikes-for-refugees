@@ -186,7 +186,6 @@ button{
   padding:1rem;
   width: 350px;
   margin: 6px;
-
 }
 
 .article__title {
@@ -202,12 +201,12 @@ button{
 
 .article__summary {
   margin-top: 0;
-  margin-bottom: 1rem;
 }
 
 .article__thumbnail {
   object-fit: contain;
   width: 5rem;
+
 }
 
 .article__read-more {
@@ -225,10 +224,14 @@ button{
 .article__read-more a:focus {
   text-decoration: underline;
 }
+.article__content{
+  width: 250px;
+  margin-left: 6rem;
+  padding: 5px;
+}
 .bottom-articles{
   display: flex;
   flex-wrap: wrap;
-  
 }
 
 .fa {
