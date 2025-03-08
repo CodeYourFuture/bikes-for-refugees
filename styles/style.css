@@ -182,8 +182,10 @@ button{
 .article {
   margin-bottom: 1rem;
   border: 1px solid lightgray;
-  border-radius: 2px;
+  border-radius: 5px;
   padding:1rem;
+  width: 350px;
+  margin: 6px;
 
 }
 
@@ -222,6 +224,11 @@ button{
 .article__read-more a:hover,
 .article__read-more a:focus {
   text-decoration: underline;
+}
+.bottom-articles{
+  display: flex;
+  flex-wrap: wrap;
+  
 }
 
 .fa {
