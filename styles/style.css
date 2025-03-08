@@ -181,6 +181,10 @@ button{
 
 .article {
   margin-bottom: 1rem;
+  border: 1px solid lightgray;
+  border-radius: 2px;
+  padding:1rem;
+
 }
 
 .article__title {
