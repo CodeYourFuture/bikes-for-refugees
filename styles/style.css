@@ -186,6 +186,7 @@ button{
   padding:1rem;
   width: 350px;
   margin: 6px;
+
 }
 
 .article__title {
@@ -201,6 +202,7 @@ button{
 
 .article__summary {
   margin-top: 0;
+  margin-bottom: 1rem;
 }
 
 .article__thumbnail {
