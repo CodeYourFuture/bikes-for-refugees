@@ -2,6 +2,7 @@
  *
  * Module: HTML/CSS
  * Lesson: 1
+ * Name: Wail Hassan
  * 
  */
 
@@ -24,6 +25,10 @@ button {
   font-size: 1rem;
 }
 
+.header-btn:hover {
+  background-color: #a94320;
+
+}
 h1,h2,h3,h4,h5,h6 {
   margin-top: 0;
   margin-bottom: 0;
@@ -48,7 +53,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 5rem;
+  height: 4rem;
   margin-bottom: 1rem;
   padding-top: 1rem;
 }
@@ -62,7 +67,10 @@ p {
 
 .navigation__list {
   display: flex;
+  gap: 2rem;
   list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
 .navigation__item {
@@ -95,7 +103,45 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+.header-btn {
+  color: #fff;
+  font-weight: 501;
+  background-color: #c05326;
+  border-radius: 4px;
+  border: none;
+  padding: 5.5px 10px;
+  font-size: 16px;
+}
+
+.btn-Donate {
+  margin-left: 2rem;
+  color: #fff;
+  font-weight: 600;
+  background-color: #c05326;
+  border-radius: 4%;
+  padding: 7px 14px;
+  font-size: 15px;
+  border: none;
+  margin-right: 0;
+}
+
+.btn-Donate:hover {
+  background-color: #a94320;
+}
+
+.btn-Volunteer {
+  color: #a94320;
+  font-weight: 600;
+  background-color: #f7eae4;
+  border-radius: 4%;
+  padding: 7px 10px;
+  font-size: 15px;
+  border: none;
+}
+
+.btn-Volunteer:hover {
+  background-color: #fff;
+}
 
 
 /* Content */
@@ -120,20 +166,39 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
-  background-color: var(--grey-light);
+  background-image: url("/images/header-bike.png");
+  background-color: #e4e4e4;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: left;
+  font-weight: 200;
+  padding: 10px;
+  align-items: flex-start;
+  font-family: sans-serif;
+ 
 }
 
 .hero h1 {
-  margin-bottom: 1rem;
-  font-size: 2.5rem;
+  padding-bottom: 1rem;
+    padding-left: 2rem;
+    font-size: 3rem;
+  font-weight: bold;
 }
+
 
 .hero p {
-  font-size: 1.2rem;
-  margin-bottom: 2rem;
+  font-size: 1.1rem;
+    padding-bottom: 2rem;
+    padding-left: 2rem;
+  text-align: center;
 }
-
 
 /* Headings */
 
@@ -145,6 +210,7 @@ p {
   font-size: 1rem;
   font-weight: 600;
   text-transform: uppercase;
+  padding-top: 2rem;
 }
 
 .heading-underline:before {
@@ -161,29 +227,65 @@ p {
 
 /* Article */
 
-.article {
-  margin-bottom: 1rem;
-}
+.article-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  }
+  
+  .article {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 20px;
+    background-color: #fff;
+    }
+  
+  
 
 .article__title {
-  margin-bottom: 0.5rem;
+  margin: 0;
+    font-weight: bold;
+    color: #1c1b1b;
   font-size: 1rem;
-  font-weight: 700;
+  padding-bottom: 1px;
 }
 
 .article__title-link {
   text-decoration: none;
-  color: var(--orange-dark);
+  color: #a53606;
 }
 
+.article__title-link:hover {
+
+  text-decoration: underline;
+  text-decoration-color: #a53606;
+}
 .article__summary {
-  margin-top: 0;
-  margin-bottom: 1rem;
+  margin: 0.25rem 0 0;
+    font-size: 1rem;
+    color: #1c1b1b;
+      padding-bottom: 1rem;
+      }
+      
+      .article-sidebar {
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+        flex: 1;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 17px;
+        margin-bottom: 10px;
 }
 
 .article__thumbnail {
+
+  width: 80px;
+  height: 80px;
   object-fit: contain;
-  width: 5rem;
+  border-radius: 4px;
+  flex-shrink: 1;
 }
 
 .article__read-more {
@@ -199,6 +301,8 @@ p {
 
 .article__read-more a:hover,
 .article__read-more a:focus {
+text-decoration: underline;
+  color: #a53606;
   text-decoration: underline;
 }
 
@@ -209,6 +313,7 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: right;
 }
 
 /* Sidebar */
@@ -228,7 +333,7 @@ p {
 .footer__content {
   border-top: 2px solid var(--orange-light);
   padding-top: 2rem;
-  padding-bottom: 2rem;
+    padding-bottom: 1rem;
 }
 
 .footer p {
