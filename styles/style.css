@@ -11,6 +11,7 @@
    --orange-dark: #c05326;
    --orange-light: #f7eae4;
    --white: #fff;
+   --space: 1rem;
  }
 
 body {
@@ -66,7 +67,7 @@ p {
 }
 
 .navigation__item {
-  padding: 0.5rem 0;
+  padding: 1rem;
 }
 
 .navigation__link {
@@ -74,6 +75,11 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+}
+
+.navigation__link:hover {
+  color: var(--orange-dark);
+  cursor: pointer;
 }
 
 
@@ -95,12 +101,63 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+button {
+  background-color: var(--orange-dark);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem;
+  cursor: pointer;
+}
 
+header > button:hover {
+  background-color: var(--white);
+  color: var(--orange-dark);
+  border: 1px solid var(--grey-light);
+}
+
+button.donate:hover {
+  background-color: var(--white);
+  color: var(--orange-dark);
+}
+
+button.volunteer {
+  background-color: var(--white);
+  color: var(--orange-dark);
+}
+
+button.volunteer:hover {
+  background-color: var(--orange-dark);
+  color: var(--white);
+}
 
 /* Content */
 
 .content {
+  display: grid;
+  grid-template-columns: 70% 30%;
+  gap: var(--space); 
+  align-items: start; 
+}
+
+.main {
+  grid-column: 1; 
+}
+
+.sidebar {
+  grid-column: 2; 
+}
+
+.learn-more {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: var(--space); 
+}
+.learn-more > h2 {
+  grid-column: span 2; /* Ensures the heading spans both columns */
+}
+
+.learn-more > .article {
   display: flex;
   flex-direction: column;
 }
@@ -120,8 +177,19 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url("../images/header-bike.jpg");
   background-color: var(--grey-light);
+  object-fit: contain;
+  max-width: 820px;
+  height: 320px;
+  color: var(--white);
+  padding-left: 2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-content {
+  padding-top: 4.5rem;
+  
 }
 
 .hero h1 {
@@ -163,6 +231,8 @@ p {
 
 .article {
   margin-bottom: 1rem;
+  border: 1px solid var(--grey-light);
+  padding: 1rem;
 }
 
 .article__title {
@@ -209,14 +279,25 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: end;
 }
 
 /* Sidebar */
 
-.sidebar {
+aside {
   display: flex;
   flex-direction: column;
   min-width: 350px;
+}
+
+aside > article {
+  display: grid;
+  grid-template-columns: 1fr 2fr; 
+}
+
+aside > article > img {
+  align-self: center;
+  justify-self: center; 
 }
 
 /* Footer */
