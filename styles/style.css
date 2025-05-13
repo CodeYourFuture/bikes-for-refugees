@@ -65,10 +65,6 @@ p {
 
 /* Navigation */
 
-/* nav {
-  display: flex;
-} */
-
 .navigation__list {
   display: flex;
   list-style: none;
@@ -118,6 +114,7 @@ button {
 .hero button:last-child {
   background-color: var(--white);
   color: var(--orange-dark);
+  margin-left: 0.5rem;
 }
 
 /* Content */
@@ -192,15 +189,13 @@ button {
 
 .articles > .article {
   flex-basis: 100%;
-  flex-grow: 0;
-  /* margin-right: 1rem; */
 }
+
 .article:last-child {
   margin-left: 1rem;
 }
 
 .article {
-  flex-grow: 1;
   margin-bottom: 1rem;
   border: 2px solid var(--grey-light);
   border-radius: 5px;
@@ -226,6 +221,7 @@ button {
 .article__thumbnail {
   object-fit: contain;
   width: 5rem;
+  margin-right: 1rem;
 }
 
 .article__read-more {
@@ -251,6 +247,7 @@ button {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: end;
 }
 
 /* Sidebar */
@@ -265,10 +262,18 @@ button {
   padding-top: 0;
 }
 
+.sidebar > .article {
+  display: flex;
+}
+
 /* Footer */
 
 .footer {
   margin-top: 2rem;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 0;
 }
 
 .footer__content {
