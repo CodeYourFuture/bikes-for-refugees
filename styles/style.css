@@ -67,6 +67,7 @@ p {
 
 .navigation__item {
   padding: 0.5rem 0;
+  margin-right: 1rem;
 }
 
 .navigation__link {
@@ -81,7 +82,8 @@ p {
 
 .text-highlight {
   color: var(--orange-dark);
-  font-weight: 600;
+  font-weight: bold;
+  color: #993513; /* darker orange */
 }
 
 .arrow-right {
@@ -94,19 +96,27 @@ p {
 
 
 /* Buttons */
-
-  /* INSERT BUTTON STYLES HERE */
-
+button {
+        background-color: var(--orange-dark);
+        color: var(--white);
+        font-weight: bold;
+        border: none;
+        padding: 0.75rem 1.25rem;
+        margin-right: 0.5rem;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+button:hover {
+        background-color: #a7441f;
+      }
 
 /* Content */
-
 .content {
   display: flex;
   flex-direction: column;
 }
 
 /* Alert */
-
 .alert {
   background-color: var(--orange-light);
   border-left: 4px solid var(--orange-dark);
@@ -115,28 +125,32 @@ p {
   line-height: 1.3;
   padding: 1.5rem 1rem;
   margin-bottom: 2rem;
+  color: #1a1a1a; /* darker text */
 }
 
 /* hero */
-
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url("https://raw.githubusercontent.com/Safia202286/bikes-for-refugees/refs/heads/main/images/header-bike.jpg");
+  background-size: cover;
+  background-position: center;
   background-color: var(--grey-light);
+  padding: 70px;
 }
 
 .hero h1 {
+  color: white;
   margin-bottom: 1rem;
   font-size: 2.5rem;
 }
 
 .hero p {
+  color: white;
   font-size: 1.2rem;
   margin-bottom: 2rem;
 }
 
 
 /* Headings */
-
 .heading-underline {
   position: relative;
   margin-bottom: 2rem;
@@ -158,12 +172,58 @@ p {
   background: var(--orange-dark);
 }
 
+/* Container for side-by-side articles*/
+      .article-container {
+        display:flex;
+        flex-wrap: wrap; /* Allows wrapping on smaller screens */
+        gap:2rem; /* Space between article boxes */
+        margin-bottom: 2rem;
+        justify-content: space-between;
+        
+      }
 
-/* Article */
-
+/* Individual articles */
 .article {
+  flex: 1 1 45%; /*lows two items per row with some spacing,Flex-grow, flex-shrink, flex-basis */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border: 1px solid #e4e4e4; /* Light grey border */
+  border-radius: 4px; /* Optional: soft rounded corners */
+  padding: 1rem;
+  background-color: #fff; /* Optional: white background for contrast */
+  box-sizing: border-box;
   margin-bottom: 1rem;
-}
+      }
+  
+/* right panel articles */
+      .article-right-panel {
+        display: inline-block;
+        border: 1px solid #e4e4e4; /* Light grey border */
+        border-radius: 4px; /* Optional: soft rounded corners */
+        padding: 1rem;
+        background-color: #fff; /* Optional: white background for contrast */
+        box-sizing: border-box;
+        margin-bottom: 1rem; 
+      }
+
+.article__thumbnail {
+        width: 120px;   /* adjust size as needed */
+        height: auto;
+        border-radius: 8px; /* optional: rounded corners */
+        object-fit: contain;
+      }
+
+ .article__content {
+       display: flex;
+       align-items: center;
+       gap: 20px; /* space between image and text */
+      }
+
+  .article__text {
+        display: flex;
+        flex-direction: column; /* stack title and summary*/
+      }   
 
 .article__title {
   margin-bottom: 0.5rem;
@@ -179,11 +239,6 @@ p {
 .article__summary {
   margin-top: 0;
   margin-bottom: 1rem;
-}
-
-.article__thumbnail {
-  object-fit: contain;
-  width: 5rem;
 }
 
 .article__read-more {
@@ -209,10 +264,10 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: right;
 }
 
 /* Sidebar */
-
 .sidebar {
   display: flex;
   flex-direction: column;
@@ -220,7 +275,6 @@ p {
 }
 
 /* Footer */
-
 .footer {
   margin-top: 2rem;
 }
