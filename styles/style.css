@@ -34,9 +34,9 @@ p {
   margin-bottom: 0;
 }
 
-.header,
+header,
 .content,
-.footer {
+footer {
   padding: 0 1.5rem;
   max-width: 1200px;
   margin: 0 auto;
@@ -44,7 +44,7 @@ p {
 
 /* Header */
 
-.header {
+header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -66,7 +66,10 @@ p {
 }
 
 .navigation__item {
-  padding: 0.5rem 0;
+  padding: 0;
+}
+.navigation__link:hover {
+  color: var(--orange-dark);
 }
 
 .navigation__link {
@@ -74,6 +77,7 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+  margin-left: 1.5rem;
 }
 
 
@@ -95,7 +99,40 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+  .donate-button {
+    background-color: var(--orange-dark);
+    border: none;
+    color: var(--white);
+    text-align: center;
+    justify-content: center;
+    font-size: .9rem;
+    padding: .3rem;
+    border-radius: .2rem;
+
+  }
+  .donate-button:hover{
+    background-color: var(--white);
+    color: var(--orange-dark);
+    border: 1px solid var(--orange-dark);
+    transition:all 0.1s ease-in;
+  }
+
+  .volunteer-button {
+    background-color: var(--white);
+    border: none;
+    color: var(--orange-dark);
+    text-align: center;
+    justify-content: center;
+    font-size: .9rem;
+    padding: .3rem;
+    border-radius: .2rem;
+  }
+  .volunteer-button:hover {
+    background-color: var(--orange-dark);
+    color: var(--white);
+    border: 1px solid var(--orange-dark);
+    transition:all 0.1s ease-in;
+  }
 
 
 /* Content */
@@ -120,18 +157,23 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
-  background-color: var(--grey-light);
+  background-image: url("../images/header-bike.jpg");
+  background-size:initial;
+  padding:5rem 0 9rem 2rem;
+  margin-bottom: 2rem;
+  height: 6rem;
 }
 
 .hero h1 {
   margin-bottom: 1rem;
   font-size: 2.5rem;
+  color: var(--white);
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+  color: var(--white);
 }
 
 
@@ -161,8 +203,16 @@ p {
 
 /* Article */
 
-.article {
+.article-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 1rem;
+}
+
+article {
   margin-bottom: 1rem;
+  border:2px solid var(--grey-light);
+  padding: 1rem;
 }
 
 .article__title {
@@ -202,6 +252,14 @@ p {
   text-decoration: underline;
 }
 
+.article-aside {
+  display: flex;
+}
+
+.article__content {
+padding-left: 1rem;
+}
+
 .fa {
   margin-right: 0.5rem;
   color: var(--orange-dark);
@@ -209,6 +267,7 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: right;
 }
 
 /* Sidebar */
@@ -221,18 +280,18 @@ p {
 
 /* Footer */
 
-.footer {
+footer {
   margin-top: 2rem;
 }
 
 .footer__content {
   border-top: 2px solid var(--orange-light);
   padding-top: 2rem;
-  padding-bottom: 2rem;
+  padding-bottom: 1rem;
 }
 
-.footer p {
-  padding-bottom: 1rem;
+footer p {
+  padding-bottom: .5rem;
   text-align: center;
   font-size: 0.85rem;
 }
@@ -244,7 +303,7 @@ p {
     flex-direction: row;
   }
 
-  .main {
+  main {
     padding-right: 2rem;
   }
 }
