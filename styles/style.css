@@ -2,7 +2,7 @@
  *
  * Module: HTML/CSS
  * Lesson: 1
- * 
+ *
  */
 
  :root {
@@ -74,8 +74,16 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+  margin: 10px;
 }
 
+.navigation__link:hover{
+  background-color: var(--orange-dark);
+  color: var(--white);
+  padding: 5px;
+  border: 1px solid var(--grey-light);
+  border-radius: 5px;
+}
 
 /* Text styles */
 
@@ -96,6 +104,43 @@ p {
 /* Buttons */
 
   /* INSERT BUTTON STYLES HERE */
+.donate-btn{
+  background-color: var(--orange-dark);
+  padding: 8px;
+  border-radius: 5px;
+  width: 150px;
+  color: var(--white);
+  border: 1px solid #d3caca;
+}
+
+
+.donate-btn-hero {
+  background-color: var(--orange-dark);
+  padding: 8px;
+  border-radius: 5px;
+  width: 165px;
+  color: var(--white);
+  border: 1px solid #d3caca;
+}
+
+.donate-btn-hero:hover {
+  color: var(--orange-dark);
+  background-color: var(--white);
+}
+
+.volunteer-btn{
+  background-color: #ffffff;
+  padding: 8px;
+  border-radius: 5px;
+  width: 160px;
+  color: var(--orange-dark);
+  border: 1px solid #d3caca;
+}
+
+.volunteer-btn:hover {
+  color: var(--white);
+  background-color: var(--orange-dark);
+}
 
 
 /* Content */
@@ -122,16 +167,40 @@ p {
 .hero {
   background-image: url("header-bike.jpg");
   background-color: var(--grey-light);
+  position: relative;
+  margin-bottom: 2.5rem;
 }
 
 .hero h1 {
   margin-bottom: 1rem;
-  font-size: 2.5rem;
+  font-size: 2rem;
+  position: absolute;
+  top: 80px;
+  color: white;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 .hero p {
-  font-size: 1.2rem;
-  margin-bottom: 2rem;
+  position: absolute;
+  color: white;
+  bottom: 250px;
+  padding-left: 20px;
+  font-size: 0.9rem;
+}
+
+.hero img{
+  width: 100%;
+  height: 100%;
+}
+
+.btn-hero{
+  position: absolute;
+  bottom: 40%;
+  margin: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 10px;
 }
 
 
@@ -161,14 +230,37 @@ p {
 
 /* Article */
 
-.article {
+.article{
   margin-bottom: 1rem;
+  border: 1px solid var(--grey-light);
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-gap: 10px;
+  align-items: center;
+
+}
+
+.article-learn-more{
+  margin-bottom: 1rem;
+  border: 1px solid var(--grey-light);
+  padding: 20px;
+
+}
+
+.learn-more-container{
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-gap: 30px;
 }
 
 .article__title {
   margin-bottom: 0.5rem;
   font-size: 1rem;
   font-weight: 700;
+}
+
+.article__content{
+  margin: 10px;
 }
 
 .article__title-link {
@@ -184,6 +276,7 @@ p {
 .article__thumbnail {
   object-fit: contain;
   width: 5rem;
+  margin: 10px;
 }
 
 .article__read-more {
@@ -209,6 +302,7 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: right;
 }
 
 /* Sidebar */
