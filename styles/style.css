@@ -63,6 +63,7 @@ p {
 .navigation__list {
   display: flex;
   list-style: none;
+  gap: 25px;
 }
 
 .navigation__item {
@@ -95,17 +96,18 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
-
-
+ button{
+  background-color:var(--orange-dark);
+  color: var(--grey-light);
+  border: none;
+  padding: 7px;
+  border-radius: 5px;
+}
 /* Content */
 
-.content {
-  display: flex;
-  flex-direction: column;
+.content{
+display: flex;
 }
-
-/* Alert */
 
 .alert {
   background-color: var(--orange-light);
@@ -117,12 +119,18 @@ p {
   margin-bottom: 2rem;
 }
 
-/* hero */
+/* hero*/
 
 .hero {
-  background-image: url("header-bike.jpg");
+ background-image: url("../images/header-bike.jpg");
   background-color: var(--grey-light);
+  height: 230px;
+  color: var(--white);
+  padding: 20px 0;
+ 
 }
+
+
 
 .hero h1 {
   margin-bottom: 1rem;
@@ -133,8 +141,23 @@ p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
 }
-
-
+.hero button {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: var(--white);
+}
+.hero .btn {
+ background-color: var(--white);
+ color: var(--orange-dark);
+ transition: all 1.8s ease;
+}
+.hero .btn:hover{
+  background-color: var(--orange-dark);
+  color:var(--white); 
+}
+.sc_hero{
+  padding-top: 50px;
+}
 /* Headings */
 
 .heading-underline {
@@ -163,8 +186,17 @@ p {
 
 .article {
   margin-bottom: 1rem;
+ 
+  /* box-shadow: 1px 1px 1px 1px rgb(252, 248, 248); */
+  box-shadow: 0 4px 10px rgba(91, 90, 90, 0.1);
+  border: 0.5px solid rgb(70, 68, 68);
+  padding: 10px 15px;
+ 
 }
-
+.sidebar .article{
+  display: flex;
+  gap: 10px;
+}
 .article__title {
   margin-bottom: 0.5rem;
   font-size: 1rem;
@@ -218,7 +250,15 @@ p {
   flex-direction: column;
   min-width: 350px;
 }
-
+#events{
+display: flex;
+justify-content: end;
+ 
+}
+#events:hover{
+  color: rgb(68, 68, 207);
+  
+}
 /* Footer */
 
 .footer {
@@ -239,6 +279,30 @@ p {
 
 /* Media queries */
 
+/* Tablets (portrait & landscape) */
+@media screen and (min-width: 600px) and (max-width: 991px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+  }
+
+  .navigation__list {
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 0;
+  }
+
+  .sidebar {
+    min-width: 100%;
+  }
+}
+
+/* Desktops */
 @media screen and (min-width: 992px) {
   .content {
     flex-direction: row;
@@ -247,4 +311,9 @@ p {
   .main {
     padding-right: 2rem;
   }
+
+  .sidebar {
+    min-width: 350px;
+  }
 }
+
