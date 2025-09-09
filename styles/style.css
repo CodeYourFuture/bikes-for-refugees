@@ -67,6 +67,7 @@ p {
 
 .navigation__item {
   padding: 0.5rem 0;
+  margin: 10px;
 }
 
 .navigation__link {
@@ -96,6 +97,28 @@ p {
 /* Buttons */
 
   /* INSERT BUTTON STYLES HERE */
+  .donatenow {
+    background-color: var(--orange-dark);
+    border: none;
+    color: var(--white);
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.5rem 0.5rem;
+    border-radius: 4px;
+    margin-left: 42px;
+  }
+
+  .Volunteer {
+    background-color: var(--white);
+    color: var(--orange-dark);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.5rem 0.5rem;
+    cursor: pointer;
+    border-radius: 4PX;
+    margin-top: 10px;
+  }
+  
 
 
 /* Content */
@@ -120,18 +143,26 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url(../images/header-bike.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 320px;
   background-color: var(--grey-light);
 }
 
 .hero h1 {
-  margin-bottom: 1rem;
-  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+  font-size: 2rem;
+  color: white;
+  padding-top: 3.8rem;
+  padding-left: 40PX;
 }
 
 .hero p {
-  font-size: 1.2rem;
   margin-bottom: 2rem;
+  color: #fff;
+  padding-left: 40PX;
+  font-weight: 600;
 }
 
 
@@ -160,15 +191,31 @@ p {
 
 
 /* Article */
-
+.articleparent {
+  display: flex;
+}
 .article {
   margin-bottom: 1rem;
+  border-style: groove;
+  padding: 10px;
+  margin-left: 5px;
+  margin-right: 5px;
+  flex: 1;
+}
+
+.articlesidebar {
+  margin-bottom: 1rem;
+  border-style: groove;
+  padding: 10px;
+  flex: 0;
+  display: flex;
 }
 
 .article__title {
   margin-bottom: 0.5rem;
   font-size: 1rem;
   font-weight: 700;
+  max-width: 220px;
 }
 
 .article__title-link {
@@ -184,6 +231,8 @@ p {
 .article__thumbnail {
   object-fit: contain;
   width: 5rem;
+  float: left;
+  padding: 10px;
 }
 
 .article__read-more {
@@ -209,6 +258,7 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  text-align: end;
 }
 
 /* Sidebar */
