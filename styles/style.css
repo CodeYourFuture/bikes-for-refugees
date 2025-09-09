@@ -148,6 +148,7 @@ p {
   background-position: center;
   height: 320px;
   background-color: var(--grey-light);
+  margin-bottom: 25px;
 }
 
 .hero h1 {
