@@ -20,8 +20,7 @@
   </head>
 
   <body>
-    <div class="header">
-
+    <header>  <!-- changed--> 
         <a href="#">
           <img
             src="images/bikes-for-refugees_logo.jpg"
@@ -29,8 +28,7 @@
             class="header__logo"
           />
         </a>
-
-        <div>
+        <nav> <!---- changed---> 
           <ul class="navigation__list">
             <li class="navigation__item">
               <a class="navigation__link" href="#">Home</a>
@@ -45,13 +43,13 @@
               <a class="navigation__link" href="#">Contact Us</a>
             </li>
           </ul>
-        </div>
+        </nav>
 
-        <button>Donate Now</button>
+        <button class="button_orange">Donate Now</button>
 
-    </div>
+    </header>
 
-    <div class="content">
+    <main> <!---- div class="content"---> 
         <div class="main">
           <div class="alert">
             You've helped us give <span class="text-highlight">72</span> bikes
@@ -64,14 +62,14 @@
               Providing donated bikes and accessories to refugees and asylum
               seekers in Scotland.
             </p>
-            <button>Donate a bike today</button>
-            <button>Volunteer</button>
+            <button class="button_orange">Donate a bike today</button>
+            <button class="button_white">Volunteer</button>
           </div>
 
           <div>
             <h2 class="heading-underline">Learn more</h2>
 
-            <div>
+            <div class="learn_more">
               <div class="article">
                 <h3 class="article__title">Why do refugees need bikes?</h3>
                 <p class="article__summary">
@@ -108,11 +106,11 @@
         <div class="sidebar">
           <h2 class="heading-underline">Upcoming events</h2>
 
-          <div class="article">
-            <img
+          <div class="article side" >
+            <img 
               class="article__thumbnail"
-              src="spring-fundraisers_thumbnail.jpg"
-              alt=""
+              src="images/spring-fundraisers_thumbnail.jpg"
+              alt="spring-fundraisers_thumbnail "
             />
             <div class="article__content">
               <h3 class="article__title">
@@ -125,11 +123,11 @@
             </div>
           </div>
 
-          <div class="article">
+          <div class="article side">
             <img
               class="article__thumbnail"
-              src="bikes-for-refugees_logo.jpg"
-              alt=""
+              src="images/bikes-for-refugees_logo.jpg"
+              alt="bikes-for-refugees_logo"
             />
             <div class="article__content">
               <h3 class="article__title">
@@ -138,11 +136,11 @@
             </div>
           </div>
 
-          <div class="article">
+          <div class="article side">
             <img
               class="article__thumbnail"
-              src="edinburgh-damascus_thumbnail.png"
-              alt=""
+              src="images/edinburgh-damascus_thumbnail.png"
+              alt="edinburgh-damascus_thumbnail"
             />
             <div class="article__content">
               <h3 class="article__title">
@@ -164,9 +162,9 @@
             All Facebook events
           </a>
         </div>
-    </div>
+      </main> <!---- /div---> 
 
-    <div class="footer">
+    <footer> <!----class="footer"--->
       <div class="footer__content">
         <p>
           <strong>Bikes for Refugees Scotland is a volunteer-led project to help
@@ -174,6 +172,6 @@
         </p>
         <p>Website by Code Your Future</p>
       </div>
-    </div>
+    </footer>
   </body>
 </html>
