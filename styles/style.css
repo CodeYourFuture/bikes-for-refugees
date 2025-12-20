@@ -192,9 +192,9 @@ p {
 }
 
 .article {
-
   border: 2px solid #e6dcd7;
   padding: 1rem;
+  gap: 1rem;
 }
 
 .article__title {
