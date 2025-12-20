@@ -144,6 +144,7 @@ p {
   background-image: url("../images/header-bike.jpg");
   background-size: cover;
   min-height: 300px;
+  color: #fff;
 }
 
 .hero h1 {
