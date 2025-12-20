@@ -24,6 +24,12 @@ button {
   font-size: 1rem;
 }
 
+button {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 5px;
+}
+
 h1,
 h2,
 h3,
@@ -101,6 +107,16 @@ p {
 /* Buttons */
 
 /* INSERT BUTTON STYLES HERE */
+
+.donate-button {
+  background-color: #c05326;
+  color: #fff;
+}
+
+.volunteer-button {
+  background-color: #fff;
+  color: #c05326;
+}
 
 
 /* Content */
