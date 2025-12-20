@@ -186,6 +186,10 @@ p {
 
 /* Article */
 
+.article__container {
+  display: flex;
+}
+
 .article {
   margin-bottom: 1rem;
 }
