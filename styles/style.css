@@ -188,10 +188,13 @@ p {
 
 .article__container {
   display: flex;
+  gap: 1rem;
 }
 
 .article {
-  margin-bottom: 1rem;
+
+  border: 2px solid #e6dcd7;
+  padding: 1rem;
 }
 
 .article__title {
@@ -246,6 +249,7 @@ p {
   display: flex;
   flex-direction: column;
   min-width: 350px;
+  gap: 1rem;
 }
 
 .sidebar article {
