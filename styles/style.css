@@ -144,7 +144,7 @@ p {
 .hero {
   background-image: url("../images/header-bike.jpg");
   background-size: cover;
-  padding: 4rem 2rem;
+  padding: 6rem 2rem;
   margin-bottom: 2rem;
   color: #fff;
 }
@@ -249,8 +249,12 @@ p {
 .sidebar {
   display: flex;
   flex-direction: column;
-  min-width: 350px;
   gap: 1rem;
+  flex: 5;
+}
+
+.main {
+  flex: 11;
 }
 
 .sidebar article {
