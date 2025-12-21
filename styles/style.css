@@ -88,6 +88,10 @@ p {
   text-decoration: none;
 }
 
+.navigation__link:hover {
+  color: #c05326;
+}
+
 
 /* Text styles */
 
@@ -107,11 +111,15 @@ p {
 
 /* Buttons */
 
-/* INSERT BUTTON STYLES HERE */
-
 .donate-button {
   background-color: #c05326;
   color: #fff;
+}
+
+.donate-button:hover {
+  cursor: pointer;
+  background-color: #fff;
+  color: #c05326;
 }
 
 .volunteer-button {
@@ -119,6 +127,11 @@ p {
   color: #c05326;
 }
 
+.volunteer-button:hover {
+  cursor: pointer;
+  background-color: #c05326;
+  color: #fff;
+}
 
 /* Content */
 
