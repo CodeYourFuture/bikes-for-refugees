@@ -5,13 +5,13 @@
  * 
  */
 
- :root {
-   --grey-dark: #292b2c;
-   --grey-light: #e4e4e4;
-   --orange-dark: #c05326;
-   --orange-light: #f7eae4;
-   --white: #fff;
- }
+:root {
+  --grey-dark: #292b2c;
+  --grey-light: #e4e4e4;
+  --orange-dark: #c05326;
+  --orange-light: #f7eae4;
+  --white: #fff;
+}
 
 body {
   margin: 0;
@@ -24,7 +24,18 @@ button {
   font-size: 1rem;
 }
 
-h1,h2,h3,h4,h5,h6 {
+button {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   margin-top: 0;
   margin-bottom: 0;
 }
@@ -67,6 +78,7 @@ p {
 
 .navigation__item {
   padding: 0.5rem 0;
+  margin: 1rem;
 }
 
 .navigation__link {
@@ -74,6 +86,10 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+}
+
+.navigation__link:hover {
+  color: var(--orange-dark);
 }
 
 
@@ -95,8 +111,27 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+.donate-button {
+  background-color: var(--orange-dark);
+  color: var(--white);
+}
 
+.donate-button:hover {
+  cursor: pointer;
+  background-color: var(--white);
+  color: var(--orange-dark);
+}
+
+.volunteer-button {
+  background-color: var(--white);
+  color: var(--orange-dark);
+}
+
+.volunteer-button:hover {
+  cursor: pointer;
+  background-color: var(--orange-dark);
+  color: var(--white);
+}
 
 /* Content */
 
@@ -120,8 +155,11 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
-  background-color: var(--grey-light);
+  background-image: url("../images/header-bike.jpg");
+  background-size: cover;
+  padding: 6rem 2rem;
+  margin-bottom: 2rem;
+  color: var(--white);
 }
 
 .hero h1 {
@@ -161,8 +199,15 @@ p {
 
 /* Article */
 
+.article__container {
+  display: flex;
+  gap: 1rem;
+}
+
 .article {
-  margin-bottom: 1rem;
+  border: 2px solid var(--grey-light);
+  padding: 1rem;
+  gap: 1rem;
 }
 
 .article__title {
@@ -209,6 +254,7 @@ p {
 
 .facebook-link {
   color: var(--orange-dark);
+  align-self: flex-end;
 }
 
 /* Sidebar */
@@ -216,7 +262,16 @@ p {
 .sidebar {
   display: flex;
   flex-direction: column;
-  min-width: 350px;
+  gap: 1rem;
+  flex: 5;
+}
+
+.main {
+  flex: 11;
+}
+
+.sidebar article {
+  display: flex;
 }
 
 /* Footer */
