@@ -89,7 +89,7 @@ p {
 }
 
 .navigation__link:hover {
-  color: #c05326;
+  color: var(--orange-dark);
 }
 
 
@@ -112,25 +112,25 @@ p {
 /* Buttons */
 
 .donate-button {
-  background-color: #c05326;
-  color: #fff;
+  background-color: var(--orange-dark);
+  color: var(--white);
 }
 
 .donate-button:hover {
   cursor: pointer;
-  background-color: #fff;
-  color: #c05326;
+  background-color: var(--white);
+  color: var(--orange-dark);
 }
 
 .volunteer-button {
-  background-color: #fff;
-  color: #c05326;
+  background-color: var(--white);
+  color: var(--orange-dark);
 }
 
 .volunteer-button:hover {
   cursor: pointer;
-  background-color: #c05326;
-  color: #fff;
+  background-color: var(--orange-dark);
+  color: var(--white);
 }
 
 /* Content */
@@ -159,7 +159,7 @@ p {
   background-size: cover;
   padding: 6rem 2rem;
   margin-bottom: 2rem;
-  color: #fff;
+  color: var(--white);
 }
 
 .hero h1 {
@@ -205,7 +205,7 @@ p {
 }
 
 .article {
-  border: 2px solid #e6dcd7;
+  border: 2px solid var(--grey-light);
   padding: 1rem;
   gap: 1rem;
 }
