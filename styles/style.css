@@ -66,7 +66,7 @@ p {
 }
 
 .navigation__item {
-  padding: 0.5rem 0;
+  padding: 0.5rem 1rem;
 }
 
 .navigation__link {
@@ -74,6 +74,10 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+}
+
+.navigation__link:hover {
+  color: var(--orange-dark);
 }
 
 
@@ -95,8 +99,35 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+.btn-primary {
+  background-color: var(--orange-dark);
+  color: var(--white);
+  bottom: none;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor:pointer;
+}
 
+.btn-secondary {
+  background-color: var(--grey-light);
+  color: var(--orange-dark);
+  bottom: none;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor:pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--white);
+  color: var(--orange-dark);
+}
+
+.btn-secondary:hover {
+  background-color: var(--orange-dark);
+  color: var(--white);
+}
 
 /* Content */
 
@@ -120,20 +151,25 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
-  background-color: var(--grey-light);
+  background-image: url("../images/header-bike.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 7rem 2rem;
+  margin-bottom: 3rem;
 }
 
 .hero h1 {
   margin-bottom: 1rem;
   font-size: 2.5rem;
+  color: var(--white);
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+  color: var(--white);
 }
-
 
 /* Headings */
 
@@ -162,7 +198,10 @@ p {
 /* Article */
 
 .article {
-  margin-bottom: 1rem;
+  border: 1px solid var(--grey-light);
+  padding: 1rem;
+  border-radius: 4px;
+  background-color: var(--white);
 }
 
 .article__title {
@@ -219,6 +258,26 @@ p {
   min-width: 350px;
 }
 
+.sidebar .article {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1rem; /* space between each event box */
+}
+
+.sidebar .article__content {
+  margin-left: 1rem;
+}
+
+/* Social Media link */
+.facebook-link {
+  color: var(--orange-dark);
+  margin-top: 0rem; /* adds space above the link */
+  display: inline-block;
+  font-weight: 600;
+  text-decoration: underline;
+  text-align: right;
+}
+
 /* Footer */
 
 .footer {
@@ -246,5 +305,10 @@ p {
 
   .main {
     padding-right: 2rem;
+  }
+
+  .articles {
+    display:flex;
+    gap: 1rem; /* space between articles boxes */
   }
 }
