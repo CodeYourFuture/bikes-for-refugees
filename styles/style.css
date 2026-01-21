@@ -5,13 +5,13 @@
  * 
  */
 
- :root {
-   --grey-dark: #292b2c;
-   --grey-light: #e4e4e4;
-   --orange-dark: #c05326;
-   --orange-light: #f7eae4;
-   --white: #fff;
- }
+:root {
+  --grey-dark: #292b2c;
+  --grey-light: #e4e4e4;
+  --orange-dark: #c05326;
+  --orange-light: #f7eae4;
+  --white: #fff;
+}
 
 body {
   margin: 0;
@@ -24,7 +24,12 @@ button {
   font-size: 1rem;
 }
 
-h1,h2,h3,h4,h5,h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   margin-top: 0;
   margin-bottom: 0;
 }
@@ -40,6 +45,7 @@ p {
   padding: 0 1.5rem;
   max-width: 1200px;
   margin: 0 auto;
+  padding: 0 4rem;
 }
 
 /* Header */
@@ -63,10 +69,11 @@ p {
 .navigation__list {
   display: flex;
   list-style: none;
+  padding: 2rem;
 }
 
 .navigation__item {
-  padding: 0.5rem 0;
+  padding: 2rem;
 }
 
 .navigation__link {
@@ -75,7 +82,9 @@ p {
   text-transform: uppercase;
   text-decoration: none;
 }
-
+.navigation__link:hover {
+  color: var(--orange-dark);
+}
 
 /* Text styles */
 
@@ -92,11 +101,9 @@ p {
   border-left-color: var(--orange-dark);
 }
 
-
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
-
+/* INSERT BUTTON STYLES HERE */
 
 /* Content */
 
@@ -120,8 +127,14 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url("../images/header-bike.jpg");
   background-color: var(--grey-light);
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  border-radius: 4px;
+  padding: 6rem 2rem;
+  margin-bottom: 3rem; /* moves the next section down */
 }
 
 .hero h1 {
@@ -134,7 +147,6 @@ p {
   margin-bottom: 2rem;
 }
 
-
 /* Headings */
 
 .heading-underline {
@@ -145,6 +157,12 @@ p {
   font-size: 1rem;
   font-weight: 600;
   text-transform: uppercase;
+}
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 equal columns */
+  gap: 2rem; /* space between the two cards */
+  margin-top: 1.5rem;
 }
 
 .heading-underline:before {
@@ -157,9 +175,6 @@ p {
   max-width: 100px;
   background: var(--orange-dark);
 }
-
-
-/* Article */
 
 .article {
   margin-bottom: 1rem;
@@ -181,9 +196,28 @@ p {
   margin-bottom: 1rem;
 }
 
+.sidebar .article {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: var(--white);
+  border: 1px solid var(--grey-light);
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
 .article__thumbnail {
-  object-fit: contain;
   width: 5rem;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.article_learn_more {
+  border: 1px solid #ccc; /* light border */
+  border-radius: 8px; /* soften the edges */
+  padding: 1.5rem; /* spacing inside the card */
+  background: white; /* optional but clean */
 }
 
 .article__read-more {
@@ -203,11 +237,15 @@ p {
 }
 
 .fa {
-  margin-right: 0.5rem;
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 0.25rem;
   color: var(--orange-dark);
 }
 
 .facebook-link {
+  display: flex;
+  justify-content: flex-end;
   color: var(--orange-dark);
 }
 
@@ -247,4 +285,34 @@ p {
   .main {
     padding-right: 2rem;
   }
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background-color: #b45f35; /* adjust shade to match design */
+  color: white;
+  border: 2px solid #b45f35;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #b45f35;
+  border: 2px solid #b45f35;
+}
+.btn-primary:hover {
+  background-color: white;
+  color: #b45f35;
+}
+
+.btn-secondary:hover {
+  background-color: #b45f35;
+  color: white;
 }
