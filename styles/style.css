@@ -63,7 +63,9 @@ p {
 .navigation__list {
   display: flex;
   list-style: none;
+  gap: 25px;
 }
+
 
 .navigation__item {
   padding: 0.5rem 0;
@@ -77,11 +79,23 @@ p {
 }
 
 
+/* Button */
+
+.btn{
+  color: white;
+  background-color: #c05326;
+  padding: 7px 10px;
+  border-radius: 5px;
+  border: none;
+
+}
+
 /* Text styles */
 
 .text-highlight {
-  color: var(--orange-dark);
+  color: #7e3511;
   font-weight: 600;
+
 }
 
 .arrow-right {
@@ -108,7 +122,7 @@ p {
 /* Alert */
 
 .alert {
-  background-color: var(--orange-light);
+  background-color: rgb(229, 228, 226);
   border-left: 4px solid var(--orange-dark);
   border-radius: 4px;
   font-size: 0.85rem;
@@ -120,19 +134,56 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
-  background-color: var(--grey-light);
+  background-image: url("/images/header-bike.jpg");
+  /* background-color: var(--grey-light); */
+width: auto;
+background-position: center;
+height: 270px;
+}
+
+.lm{
+  margin-top: 15px;
 }
 
 .hero h1 {
+  position: relative;
   margin-bottom: 1rem;
   font-size: 2.5rem;
+ color: white;
+ margin-left: 50px;
+ top: 30px;
+
+
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+ color: white;
+ margin-top: 50px;
+ margin-left: 50px;
 }
+
+.btr{
+margin-left: 50px;
+background-color: #c05326;
+color: white;
+border: none;
+padding: 8px 10px;
+border-radius: 5px;
+
+
+}
+
+.bts{
+  color: #893715;
+  border: none;
+padding: 7px 10px;
+border-radius: 5px;
+margin-left: 1px;
+}
+
+
 
 
 /* Headings */
@@ -158,12 +209,38 @@ p {
   background: var(--orange-dark);
 }
 
+/* Learn More section */
+.lrn{
+  display:flex;
+   gap: 15px;
+}
+
+.more{
+border: solid gray 1px;
+padding: 30px;
+border-radius: 4px;
+
+}
+
 
 /* Article */
 
 .article {
+  display: flex;
   margin-bottom: 1rem;
+  border: solid rgb(169, 154, 154) 0.5px;
+  padding: 20px;
+  border-radius: 2px;
+  
+  
+
 }
+
+.article__content{
+
+  margin-left: 12px;
+}
+
 
 .article__title {
   margin-bottom: 0.5rem;
@@ -211,6 +288,12 @@ p {
   color: var(--orange-dark);
 }
 
+.fb{
+  position: relative;
+  left: 190px;
+
+}
+
 /* Sidebar */
 
 .sidebar {
@@ -247,4 +330,24 @@ p {
   .main {
     padding-right: 2rem;
   }
+}
+
+
+.ok a:hover{
+  color: orange;
+}
+
+.btn:hover{
+background-color: white;
+color: #c05326;
+}
+
+.btr:hover{
+background-color: white;
+color: #c05326;
+}
+
+.bts:hover{
+background-color: #c05326;
+color: white;
 }
