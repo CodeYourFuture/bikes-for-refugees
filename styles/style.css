@@ -74,6 +74,12 @@ p {
   font-weight: 600;
   text-transform: uppercase;
   text-decoration: none;
+  padding: 5px;
+  transition: 300ms;
+}
+
+.navigation__link:hover{ 
+ color: #c05326;
 }
 
 
@@ -97,6 +103,38 @@ p {
 
   /* INSERT BUTTON STYLES HERE */
 
+  .hero__button--1st {
+  margin-bottom: 4rem;
+  position: absolute;
+  bottom: 0;
+  margin-left: 2rem;
+  background-color: #c05326;
+  color: white;
+  height: 36px;
+}
+
+.hero__button--2nd {
+  margin-bottom: 4rem;
+  position: absolute;
+  bottom: 0;
+  margin-left: 12rem;
+  height: 36px;
+}
+.donate {
+  background-color: #c05326;
+  color: #fff;
+  padding: 5px;
+}
+
+button:hover{
+  background-color: #fff;
+  color: #c05326;
+}
+
+.hero__button--2nd:hover{
+  background-color: #c05326; 
+  color: #fff;
+}
 
 /* Content */
 
@@ -115,24 +153,39 @@ p {
   line-height: 1.3;
   padding: 1.5rem 1rem;
   margin-bottom: 2rem;
+  
 }
 
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
-  background-color: var(--grey-light);
+  background-image: url('../images/header-bike.jpg'); 
+  background-position: center;
+  width: auto;
+  height: 362px;
+  margin-bottom: 2rem;
+  alt: 'bike up against a shed'; 
+  position: relative;
 }
 
 .hero h1 {
   margin-bottom: 1rem;
+  margin-left: 2rem;
+  margin-top: 2rem;
   font-size: 2.5rem;
+  color: #fff;
+  padding-top: 80px;
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+  margin-left: 2rem;
+  color: #fff;
+  position: absolute;
+  top: 50%;
 }
+
 
 
 /* Headings */
@@ -163,12 +216,31 @@ p {
 
 .article {
   margin-bottom: 1rem;
+  display: flex;
+  position: relative;
+  border: 0.5px, solid, black
+}
+
+.article2 {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.article2__pt1 {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+  border: 0.5px, solid, black;
+  padding: 10px;
 }
 
 .article__title {
   margin-bottom: 0.5rem;
   font-size: 1rem;
   font-weight: 700;
+  display: block;
+  padding-top: 10px;
 }
 
 .article__title-link {
@@ -184,6 +256,7 @@ p {
 .article__thumbnail {
   object-fit: contain;
   width: 5rem;
+  padding: 10px
 }
 
 .article__read-more {
