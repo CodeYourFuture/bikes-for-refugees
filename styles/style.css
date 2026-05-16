@@ -14,15 +14,13 @@
  }
 
 body {
-  margin: 0;
-}
-
-body,
-button {
   font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
   color: var(--grey-dark);
   font-size: 1rem;
+  margin: 0;
 }
+
+
 
 h1,h2,h3,h4,h5,h6 {
   margin-top: 0;
@@ -63,6 +61,7 @@ p {
 .navigation__list {
   display: flex;
   list-style: none;
+  gap: 1.5rem;
 }
 
 .navigation__item {
@@ -76,6 +75,9 @@ p {
   text-decoration: none;
 }
 
+.navigation__link:hover {
+  color: #D62B2B;;
+}
 
 /* Text styles */
 
@@ -95,8 +97,36 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+button {
+  font: inherit;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem;
+  cursor: pointer;
+}
 
+.button_red {
+  background-color: #D62B2B;
+  color: white;
+}
+
+.button_outline  {
+  background-color: white;
+  color: #D62B2B;
+  
+}
+
+.button_red:hover {
+  background: white;
+  color: #D62B2B;
+  border: 1px solid #D62B2B;
+}
+
+.button_outline:hover {
+   color: #D62B2B;
+  background: transparent;
+  border: 1px solid #D62B2B;
+}
 
 /* Content */
 
@@ -120,18 +150,26 @@ p {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  background-image: url("../images/header-bike.jpg");
   background-color: var(--grey-light);
+  padding: 2rem;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 30px;
+  
 }
 
 .hero h1 {
   margin-bottom: 1rem;
   font-size: 2.5rem;
+  color: white;
 }
 
 .hero p {
   font-size: 1.2rem;
-  margin-bottom: 2rem;
+  margin-bottom: 8rem;
+  color: white;
 }
 
 
@@ -158,11 +196,33 @@ p {
   background: var(--orange-dark);
 }
 
+.learn-more-container {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 10px;
+}
+
 
 /* Article */
 
 .article {
   margin-bottom: 1rem;
+  display: flex;
+  border: 1px solid #DED7D7;
+  padding: 10px;
+}
+
+/* Section 1 */
+.article-row {
+  flex-direction: row;
+  gap: 10px;;
+}
+
+/* Section 2 */
+.article-column {
+  flex-direction: column;
 }
 
 .article__title {
