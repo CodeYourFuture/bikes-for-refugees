@@ -66,7 +66,7 @@ p {
 }
 
 .navigation__item {
-  padding: 0.5rem 0;
+  padding: 0.5rem 1rem;
 }
 
 .navigation__link {
@@ -134,12 +134,70 @@ p {
   margin-bottom: 2rem;
 }
 
+/* Container */
+/* 1. Make the container the anchor point */
+.image-container{
+  position: relative;
+  /* display: inline-block;/* Keeps container the same size as the image */
+  
+  height:350px;
+
+  background-image: url('../images/header-bike.jpg');
+  background-repeat: repeat-x;
+  background-position: left top;
+  background-size: auto 100%;
+}
+/* 2. Make sure the image behaves nicely */
+.image-container img{
+  display: block;
+  width: auto; /* Or set a specific width like 500px */
+  height:auto;
+}
+/* 3. Position the text exactly where you want it */
+.overlay-text{
+  position: absolute;
+
+  /* Centering Tricks */
+  top: 50%;
+  width: 90%;
+  transform: translate(5%, -50%);/* Perfectly centers the text box */
+
+  /*Styling the readability */
+  color: white;
+  font-family: sans-serif;
+  font-weight: 100;
+  
+}
+.overlay-text h1{
+  font-size: 35px;
+}
+.overlay-text p{
+  font-size: 19px;
+}
+button{
+  font-size: 15px;
+  border: none;
+  outline: none;
+  height: 35px;
+  border-radius: 4px;
+}
+button#red{
+  color: white;
+  background-color: #c05326;
+  padding: 0 1rem 0 1rem;
+}
+button#white{
+  color: #c05326; 
+  background-color: white; 
+  padding: 0 1rem 0 1rem;
+}
 
 /* Headings */
 
 .heading-underline {
   position: relative;
   margin-bottom: 2rem;
+  margin-top: 3rem;
   padding-bottom: 0.5rem;
   border-bottom: 2px solid var(--orange-light);
   font-size: 1rem;
@@ -158,11 +216,25 @@ p {
   background: var(--orange-dark);
 }
 
+/* Grid box */
+.flex-grid {
+  display: flex;
+}
+.col {
+  flex: 1;
+}
 
 /* Article */
 
 .article {
   margin-bottom: 1rem;
+  border:#ccc 1px solid;
+  border-radius: 3px;
+  padding: 1rem;
+  margin: 0.5rem;
+}
+#withThumbnail{
+    display: flex;
 }
 
 .article__title {
@@ -184,6 +256,8 @@ p {
 .article__thumbnail {
   object-fit: contain;
   width: 5rem;
+  padding-right: 1rem;
+  
 }
 
 .article__read-more {
@@ -200,6 +274,12 @@ p {
 .article__read-more a:hover,
 .article__read-more a:focus {
   text-decoration: underline;
+}
+
+
+.social-container{
+  position: relative;
+  align-self:end;
 }
 
 .fa {
